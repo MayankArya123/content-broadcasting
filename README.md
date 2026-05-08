@@ -1,34 +1,86 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Content Broadcasting System Frontend
 
-## Getting Started
+A role-based educational content broadcasting frontend built with Next.js, Tailwind CSS, and a small custom shadcn-style UI layer.
 
-First, run the development server:
+## Project Overview
+
+This app simulates a content management workflow where:
+- **Teachers** upload subject-based broadcast content with scheduling.
+- **Principals** review pending content, approve or reject it, and filter content lists.
+- **Students / public users** view live teacher content on a public page.
+
+## Key Features
+
+- Authentication with role-based redirects
+- Teacher dashboard with content stats
+- Content upload form with file validation and preview
+- My content page with status and scheduling states
+- Principal dashboard, pending approval workflow, and all content filtering
+- Public live page with loading and empty states
+- Mock service layer for API-style integration
+- Responsive layout and reusable UI components
+
+## Tech Stack
+
+- Next.js App Router
+- React
+- JavaScript
+- Tailwind CSS
+- React Hook Form
+- Zod
+- Axios
+
+## Folder Structure
+
+- `src/app/` — main pages and routes
+- `src/components/` — reusable UI components
+- `src/context/` — authentication context
+- `src/services/` — mocked API service layer
+- `src/layouts/` — dashboard shell and shared layout
+- `src/lib/` — utility helpers
+
+## Run Locally
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Build
 
-## Learn More
+Validate production build:
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run build
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Demo Credentials
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Teacher: `teacher@example.com` / `123`
+- Principal: `principal@example.com` / `123`
 
-## Deploy on Vercel
+## Routes
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- `/` — app landing page
+- `/auth` — login page
+- `/teacher` — teacher dashboard
+- `/teacher/upload` — upload content
+- `/teacher/content` — teacher content list
+- `/principal` — principal dashboard
+- `/principal/pending` — pending approval workflow
+- `/principal/content` — all content list
+- `/live/[teacherId]` — public live broadcast page
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Notes
+
+- Authentication and data are mocked in the browser for frontend demonstration purposes.
+- The service layer is designed to be replaceable with a real backend later.

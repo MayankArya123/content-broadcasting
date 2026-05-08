@@ -1,0 +1,50 @@
+[
+  {
+    "id": "item-1",
+    "teacherEmail": "teacher@example.com",
+    "teacherId": "1",
+    "title": "Algebra Basics",
+    "subject": "Math",
+    "description": "A short introduction to variables and equations.",
+    "fileUrl": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=800&q=80",
+    "fileName": "algebra.png",
+    "startTime": "2026-05-07T17:22:10.713Z",
+    "endTime": "2026-05-07T19:22:10.713Z",
+    "rotationDuration": 20,
+    "status": "approved",
+    "rejectedReason": "",
+    "createdAt": 1778170930713
+  },
+  {
+    "id": "item-2",
+    "teacherEmail": "teacher@example.com",
+    "teacherId": "1",
+    "title": "Biology Live Session",
+    "subject": "Science",
+    "description": "Active broadcast for live biology learning.",
+    "fileUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
+    "fileName": "biology.png",
+    "startTime": "2026-05-07T17:52:10.713Z",
+    "endTime": "2026-05-07T18:52:10.713Z",
+    "rotationDuration": 30,
+    "status": "approved",
+    "rejectedReason": "",
+    "createdAt": 1778175730713
+  },
+  {
+    "id": "item-3",
+    "teacherEmail": "teacher@example.com",
+    "teacherId": "1",
+    "title": "Chemistry Basics",
+    "subject": "Science",
+    "description": "Introduction to chemical reactions and bonding.",
+    "fileUrl": "https://images.unsplash.com/photo-1532187863486-abbb9db649f3?auto=format&fit=crop&w=800&q=80",
+    "fileName": "chemistry.png",
+    "startTime": "2026-05-07T20:22:10.713Z",
+    "endTime": "2026-05-07T21:22:10.713Z",
+    "rotationDuration": 25,
+    "status": "pending",
+    "rejectedReason": "",
+    "createdAt": 1778177230713
+  }
+]
